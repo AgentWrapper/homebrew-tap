@@ -5,8 +5,7 @@ cask "agent-orchestrator" do
   sha256 arm:   "3abf949afda44423cc7ec3cbb4a0d94f9cd569a37955ad35984575f3f54ba603",
          intel: "c4776cc8e2b8a9ea6384b4f681fc39b4acb0d2602ea70e7021dccf9c1ef807b3"
 
-  url "https://github.com/AgentWrapper/agent-orchestrator/releases/download/v#{version}/agent-orchestrator-darwin-#{arch}.zip",
-      verified: "github.com/AgentWrapper/agent-orchestrator/"
+  url "https://github.com/AgentWrapper/agent-orchestrator/releases/download/v#{version}/agent-orchestrator-darwin-#{arch}.zip"
   name "Agent Orchestrator"
   desc "Orchestrator for running parallel coding agents"
   homepage "https://github.com/AgentWrapper/agent-orchestrator"
